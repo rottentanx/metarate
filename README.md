@@ -4,6 +4,9 @@
 
 ### Automated movie and TV show ratings for streaming platforms
 
+<img width="699" height="330" alt="image" src="https://github.com/user-attachments/assets/d66d49e1-4e2c-4881-af7c-c336458387df" />
+
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow.svg)](https://www.ecma-international.org/ecma-262/)
 [![Userscript](https://img.shields.io/badge/Type-Userscript-green.svg)](https://www.tampermonkey.net/)

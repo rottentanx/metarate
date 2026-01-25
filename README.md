@@ -4,7 +4,9 @@
 
 ### Automated movie and TV show ratings for streaming platforms
 
-<img width="699" height="330" alt="image" src="https://github.com/user-attachments/assets/d66d49e1-4e2c-4881-af7c-c336458387df" />
+<img width="1870" height="477" alt="image" src="https://github.com/user-attachments/assets/01290522-b8d6-47b9-8584-e2b1fc9d402b" />
+
+
 
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
